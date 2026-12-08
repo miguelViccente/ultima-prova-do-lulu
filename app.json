@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "TrabalhoLuis",
+    "slug": "trabalholuis",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F3F8F1"
+    },
+    "android": {
+      "package": "com.estudante.trabalholuis"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-status-bar"
+    ]
+  }
+}
